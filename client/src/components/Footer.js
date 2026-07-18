@@ -17,9 +17,9 @@ function Footer() {
             {t("hero_subtitle") || "Premium Elegance for Your Home. Discover our exclusive collection of meticulously designed Royal Doors."}
           </p>
           <div className="social-links mt-4">
-            <a href="#" className="social-icon"><i className="fab fa-instagram"></i></a>
-            <a href="#" className="social-icon"><i className="fab fa-telegram"></i></a>
-            <a href="#" className="social-icon"><i className="fab fa-facebook-f"></i></a>
+            <a href="#!" className="social-icon"><i className="fab fa-instagram"></i></a>
+            <a href="#!" className="social-icon"><i className="fab fa-telegram"></i></a>
+            <a href="#!" className="social-icon"><i className="fab fa-facebook-f"></i></a>
           </div>
         </div>
 
