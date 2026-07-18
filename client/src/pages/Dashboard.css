@@ -1,0 +1,273 @@
+.dashboard-page {
+  min-height: 80vh;
+  padding: 1rem 0; /* Reduced padding */
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-glass);
+}
+
+.dashboard-header h1 {
+  font-size: 1.5rem; /* Smaller header */
+  margin: 0;
+}
+
+.tab-nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tab-nav .btn-outline {
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+.stats-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.stats-card {
+  flex: 1;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 8px; /* Tighter radius */
+}
+
+.stats-card h3 {
+  font-size: 0.9rem;
+  margin-bottom: 0.2rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stats-card p {
+  font-size: 1.6rem;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  margin: 0;
+  color: var(--gold);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 900px) {
+  .dashboard-grid {
+    grid-template-columns: 320px 1fr; /* Compact sidebar for form */
+  }
+}
+
+.dashboard-card {
+  padding: 1.2rem; /* Compact padding */
+  border-radius: 8px;
+}
+
+.dashboard-card h2 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px dashed var(--border-glass);
+  padding-bottom: 0.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  font-size: 0.75rem;
+  margin-bottom: 0.3rem;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+  padding: 0.5rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.list-container {
+  padding-right: 0.5rem;
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.list-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.list-item:last-child {
+  border-bottom: none;
+}
+
+.item-img {
+  width: 50px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid var(--border-glass);
+}
+
+.item-details {
+  flex: 1;
+  padding: 0 1rem;
+  font-size: 0.85rem;
+}
+
+.item-details strong {
+  font-size: 1rem;
+  color: var(--gold-light);
+}
+
+.item-badges {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.btn-sm-danger {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.75rem;
+  color: var(--error);
+  border: 1px solid var(--error);
+  background: transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.btn-sm-danger:hover {
+  background: var(--error);
+  color: #fff;
+}
+
+/* Accounting List Item */
+.accounting-list-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  align-items: center;
+}
+
+.accounting-item-left {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.accounting-img {
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 50% !important;
+}
+
+.accounting-stats-text {
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+}
+
+.accounting-item-right {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .form-row, .stats-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tab-nav {
+    width: 100%;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+  }
+
+  .tab-nav .btn-outline {
+    flex: 1;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .item-badges {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .list-item {
+    flex-direction: column;
+    position: relative;
+  }
+
+  .item-img {
+    width: 100%;
+    height: 120px;
+    margin-bottom: 0.8rem;
+  }
+
+  .item-details {
+    padding: 0;
+    width: 100%;
+  }
+
+  .btn-sm-danger {
+    position: absolute;
+    top: 0.8rem;
+    right: 0;
+  }
+
+  .accounting-list-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .accounting-item-left {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .accounting-item-right {
+    text-align: left;
+    margin-top: 0.5rem;
+  }
+
+  .accounting-img {
+    width: 60px !important;
+    height: 60px !important;
+    border-radius: 8px !important;
+  }
+}
